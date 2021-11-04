@@ -11,6 +11,6 @@ Assume a simple pathway of text and arrows
 * <a href="../">.. = WIKI (no, pyamiimage)</a>
 * <a href="../blob/main/test">pyamiimage/test</a>
 
-<img src="../../blob/main/test/resources/biosynth_3_snippet_1.png"/>
+<img src="../blob/main/test/resources/biosynth_3_snippet_1.png"/>
 
 xxx
