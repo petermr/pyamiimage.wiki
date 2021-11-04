@@ -6,9 +6,10 @@ Assume a simple pathway of text and arrows
 
 <!-- https://github.com/petermr/pyamiimage/wiki/Joining-arrows-and-text/ -->
 
-<a href="https://github.com/petermr/pyamiimage/wiki/Joining-arrows-and-text/">WIKI item</a>
-<a href="https://github.com/petermr/pyamiimage/wiki/">WIKI</a>
-<a href="https://github.com/petermr/pyamiimage/">pyamiimage</a>
+* <a href="https://github.com/petermr/pyamiimage/wiki/Joining-arrows-and-text/">WIKI item</a>
+* <a href="https://github.com/petermr/pyamiimage/wiki/">WIKI</a>
+* <a href="../">.. = WIKI</a>
+* <a href="https://github.com/petermr/pyamiimage/">pyamiimage</a>
 
 <img src="../../blob/main/test/resources/biosynth_3_snippet_1.png"/>
 
