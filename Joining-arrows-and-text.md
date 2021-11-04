@@ -10,7 +10,8 @@ Assume a simple pathway of text and arrows
 * <a href="https://github.com/petermr/pyamiimage/wiki/">WIKI</a>
 * <a href="../">.. = WIKI (no, pyamiimage)</a>
 * <a href="../blob/main/test">pyamiimage/test</a>
-* <a href="../blob/main/test">pyamiimage/test/resources</a>
+* <a href="../blob/main/test/resources"> test/resources</a>
+* <a href="../blob/main/test/resources/biosynth_3_snippet_1.png"> test/resources/biosynth_3_snippet_1.png</a>
 
 <img src="../blob/main/test/resources/biosynth_3_snippet_1.png"/>
 
