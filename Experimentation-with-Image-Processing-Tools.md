@@ -104,3 +104,17 @@ This image shows where it has detected nodes and edges. Each of the edges have b
 ## Words
 We used the cropped image with arrows removed as shown in [Tesseract-HOCR](https://github.com/petermr/pyamiimage/wiki/_new#tesseract-hocr) to generate the hocr output. Using the HOCR output we can detect boxes around individual words as shown here:
 ![](https://github.com/petermr/pyamiimage/blob/main/assets/documentation/biosynth_path_1_bbox_around_words.png)
+
+## Tesseract settings
+Tesseract works best with plain text. By default tesseract attempts to guess the layout of the document and process it based on that. For example, on seeing columns of text, it may assume that the texts are in a columns and process it vertically. We can change the settings in tesseract depending on our use case.
+
+### Consider this image:
+![](https://github.com/petermr/pyamiimage/blob/main/test/resources/biosynth_path_8.jpeg)
+  
+### Here is an example of tesseract running on default settings:
+![](https://github.com/petermr/pyamiimage/blob/main/assets/documentation/biosynth_8_pretweak.svg)
+  
+### Here is the same image output from tesseract running on sparse text detection settings (--psm 12)
+![](https://github.com/petermr/pyamiimage/blob/main/assets/documentation/biosynth_8.svg)
+  
+Notice how the OCR words much better in the areas surrounding the complex arrows. Tesseract is not designed to account for graphics primitives hence the arrrows can throw off tesseract's OCR in it's default settings.
