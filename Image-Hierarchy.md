@@ -1,0 +1,39 @@
+### Figure (as from publisher)
+- Panels (e.g. A, B, C...)
+  - annotation
+  - images (photos, histology)
+  - colour/component blocks
+  - words
+  - skeleton
+    - graph
+      - islands
+        - nodes
+        - edges
+- Text
+  - phrases
+    - words
+- Legends
+  - boxes
+  - text
+- Plots
+  - axes
+    - spines
+    - ticks
+    - title
+    - values
+    - units
+  - legend
+    - symbol
+    - line/colour
+  - lines
+    - style
+  - points
+    - symbol
+    - coordinates
+    - annotation
+    - error bars
+  - bars
+    - blocks
+    - shading
+     - bounding box
+      - error bars
