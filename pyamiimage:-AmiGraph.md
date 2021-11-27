@@ -46,3 +46,10 @@ All the points in the node. Often this is the same as the CENTROID, but some nod
 
 a pair of node keys. We will order them numerically (lo-hi)
 
+* PTS ("pts") (check this)
+
+All the points in the edge. Note that edges may be curved and so the `BBox` may extend between corners of the nodes.
+
+## bounding boxes
+
+There will be `BBox` objects for `AmiGraph`, `AmiIsland`, `AmiEdge` and (opt
