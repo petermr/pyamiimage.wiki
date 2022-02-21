@@ -1,6 +1,8 @@
 Welcome to the pyamiimage wiki!
 
-# Inspiration
+`pyamiimage` is a tool to extract semantic information from diagrams. The diagrams can be pathway diagrams, plots, charts or more.
+
+# Introduction
 We had an idea a few months back - we should try to build an automated tool that could extract semantic data from an image. An example of the is given as follows:
 
 Image:
@@ -27,4 +29,39 @@ Terpenes are synthesized in the plant leaves, flowers and fruits using various t
 ![image](https://user-images.githubusercontent.com/45652303/154858494-cd85f23a-aaa6-400a-9218-d23e2c14cad1.png)
 
 
-And extract all the relevant pathway information from this image. 
+And extract all the relevant pathway information from this image, we can effectively create a smart image with links to wikidata, kegg or other databases in SVG. We can essentially annotate the diagram, AUTOMATICALLY.  
+This can be used to mine new pathway information from scientific literature and store it in a public database such as [wikipathways](https://www.wikipathways.org/index.php/WikiPathways) very quickly. 
+
+## Installation
+`pyamiimage` can be downloaded via pip: 
+```
+pip install pyamiimage
+```
+`pyamimage` requires Tesseract to run. Make sure you have [Tesseract](https://tesseract-ocr.github.io/tessdoc/Installation.html) installed and it runs from the terminal with:
+```
+tesseract -h
+```
+## Usage
+### Python
+`pyamiimage` can be accessed as a python library.  
+```
+from pyamiimage.ami_image import AmiImage
+from pyamiimage.ami_graph import AmiGraph
+from pyamiimage.ami_ocr import AmiOCR
+
+image = AmiImage.create_gray_from_path(IMAGE_PATH)
+bin_img = AmiImage.create_white_binary_from_image(image)
+ocr = AmiOCR(bin_img)
+words = ocr.get_words()
+```
+
+`pyamiimage` is still in developmental phase. Currently it only supports text extraction via the command-line.
+You can run pyamiimage from the terminal with:
+```
+pyamiimage --text /path/to/image/file /path/to/output/file
+```
+ 
+## Contribution
+Please open issues on Github whenever you encounter any issues with `pyamiimage`. It will greatly help making our software better.
+
+If you would like to contribute, please fork and submit pull requests. Please open issues whenever making major changes. 
