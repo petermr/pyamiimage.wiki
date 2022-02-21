@@ -1,8 +1,8 @@
-Welcome to the pyamiimage wiki!
+# `pyamiimage`
 
 `pyamiimage` is a tool to extract semantic information from diagrams. The diagrams can be pathway diagrams, plots, charts or more.
 
-# Introduction
+## Story
 We had an idea a few months back - we should try to build an automated tool that could extract semantic data from an image. An example of the is given as follows:
 
 Image:
